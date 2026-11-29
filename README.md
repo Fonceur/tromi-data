@@ -41,7 +41,8 @@ Each history line is one change:
 
 The first line of a station and grade in the daily files is a baseline, not a change.
 
-**A failed run means the feed looks wrong:** under 2,000 stations, or most of them unpriced.
+**A failed run means the feed looks wrong:** under 2,000 stations, most of them unpriced, or
+a `generated_at` that isn't a real `YYYY-MM-DDTHH:MM:SS` time (it names the day's file).
 It writes nothing and fails on purpose. Fix `collect.py` quickly, because every day it
 stays down is history lost for good.
 
