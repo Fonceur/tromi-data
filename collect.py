@@ -17,10 +17,12 @@ and grades join directly onto its `price_snapshots` table. Keep the two in step.
 import gzip
 import json
 import math
+import re
 import sys
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime
 from pathlib import Path
 
 FEED_URL = "https://regieessencequebec.ca/stations.geojson.gz"
@@ -42,6 +44,9 @@ MAX_MISPLACED_SHARE = 0.5
 # Below these a bad payload must not reach the archive: write nothing and fail.
 MIN_STATIONS = 2000
 MIN_PRICED_SHARE = 0.5
+
+# 'YYYY-MM-DDTHH:MM:SS', ASCII digits only.
+STAMP_SHAPE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}")
 
 
 class FeedRejected(Exception):
@@ -155,12 +160,22 @@ def diff_prices(previous, current):
 def feed_time(feed):
     """'2026-10-31T02:00:00.3574647Z' -> '2026-10-31T02:00:00Z'."""
     generated = (feed.get("metadata") or {}).get("generated_at") or ""
-    if len(generated) < 19:
+    # The stamp names the day's file, is written into every line and is compared
+    # as text with the last one, so it must be exactly this shape and a real date.
+    stamp = generated[:19] if isinstance(generated, str) else ""
+    if not STAMP_SHAPE.fullmatch(stamp):
         raise FeedRejected(f"bad generated_at: {generated!r}")
-    return generated[:19] + "Z"
+    try:
+        datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%S")
+    except ValueError:
+        raise FeedRejected(f"bad generated_at: {generated!r}") from None
+    return stamp + "Z"
 
 
 def history_path(root, stamp):
+    """`stamp` is `feed_time`'s; anything else could name a file outside `history/`."""
+    if not STAMP_SHAPE.fullmatch(stamp[:19]):
+        raise ValueError(f"not a feed time: {stamp!r}")
     return root / "history" / stamp[:4] / stamp[5:7] / f"{stamp[8:10]}.ndjson"
 
 

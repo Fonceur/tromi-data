@@ -181,6 +181,26 @@ class Record(unittest.TestCase):
         with self.assertRaises(collect.FeedRejected):
             collect.record(bad, '"e1"', self.root)
 
+    def test_a_timestamp_that_is_not_a_date_is_rejected_and_touches_nothing(self):
+        for stamp in ("../../../../tmp/x/00:00:00Z",   # would name a file outside history/
+                      "2026/10/31T02:00:00.3574647Z",
+                      "2026-13-31T02:00:00Z",          # no such month
+                      "2026-02-30T02:00:00Z",          # no such day
+                      "2026-10-31 02:00:00Z",
+                      "٢٠٢٦-10-31T02:00:00Z",          # digits, but not ASCII
+                      20261031020000):
+            with self.subTest(stamp=stamp):
+                with self.assertRaises(collect.FeedRejected):
+                    collect.record(feed(stamp=stamp), '"e1"', self.root)
+                self.assertEqual(list(self.root.iterdir()), [])
+
+    def test_history_path_takes_only_a_feed_time(self):
+        root = Path("/archive")
+        self.assertEqual(collect.history_path(root, "2026-10-31T02:00:00Z"),
+                         root / "history" / "2026" / "10" / "31.ndjson")
+        with self.assertRaises(ValueError):
+            collect.history_path(root, "../../../../tmp/x/00:00:00Z")
+
     def test_state_diffs_stay_line_based(self):
         collect.record(feed(count=2100), '"e1"', self.root)
         text = (self.root / "state" / "latest.json").read_text(encoding="utf-8")
