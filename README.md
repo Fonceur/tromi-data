@@ -17,7 +17,10 @@ Régie essence Québec republishes its feed every 5 minutes and keeps only the l
 the Régie doesn't plan to publish a per-station history, so a price that isn't recorded on the day
 can't be recovered. `.github/workflows/collect.yml` runs `collect.py` on an hourly schedule.
 GitHub drops some scheduled runs: on an every-3-hours schedule it ran 3 a day, not 8, so a change
-can be stamped several hours late.
+can be stamped several hours late. The hourly one fared no better: 2 to 5 runs a day from 2026-11-10
+to 2026-12-01, 8 hours apart at the median and 17.3 at most. Since 2026-12-01 a job on the
+maintainer's Mac also starts the workflow by `workflow_dispatch` at :17 each hour; the schedule
+stays as the fallback while that Mac is off.
 
 | Path | What |
 |---|---|
