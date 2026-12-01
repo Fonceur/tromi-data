@@ -157,9 +157,9 @@ Live since 2026-11-07.
 ### `days/prices-YYYY-MM-DD.json`
 
 The 30-day file cut at Québec midnight, one file per day of its window: 31 files, the first and
-the last partial. Tromi for Android, from version 1.0.9, fills a gap of more than 12 hours in a
-phone's history from the days it covers, rather than the whole file. Live from the first deploy
-after 2026-11-15.
+the last partial. Tromi, for Android from version 1.0.9 and for iPhone and iPad from version 1.0.4,
+fills a gap of more than 12 hours in a phone's history from the days it covers, rather than the
+whole file. Live from the first deploy after 2026-11-15.
 
 ```json
 {"schema":1,"source":"Régie essence Québec, Régie de l'énergie","source_url":"https://regieessencequebec.ca",
