@@ -2229,6 +2229,7 @@
 "7979_lacordaire_,_montréal_h1r_2a1":{"brand": "Petro-Canada", "lat": 45.583922, "lon": -73.591153, "name": "9086-6922 QUEBEC INC", "region": "Montréal"},
 "797_boul._albiny-paquette,_mont-laurier_j9l_1l5":{"brand": "Petro-Canada", "lat": 46.551457, "lon": -75.491012, "name": "Dépanneur Sprint Albiny-Paquette", "region": "Laurentides"},
 "798_boul._arthur-sauvé,_saint-eustache_j7r_4k3":{"brand": "Shell", "lat": 45.581467, "lon": -73.922528, "name": "Filgo St-Eustache", "region": "Laurentides"},
+"79_rte_138,_les_escoumins_g0t_1k0":{"brand": "Petro-Canada", "lat": 48.326719, "lon": -69.417895, "name": "Dépanneur Chamberland", "region": "Côte-Nord"},
 "7_boul._industriel,_témiscouata-sur-le-lac_g0l_1e0":{"brand": "Ultramar", "lat": 47.679401, "lon": -68.898556, "name": "9425-0248 Quebec Inc.", "region": "Bas-Saint-Laurent"},
 "7_ch._bellevue_ouest,_cap-saint-ignace_g0r_1h0":{"brand": "Petro-Canada", "lat": 47.017531, "lon": -70.43935, "name": "Dépanneur Sprint Bellevue", "region": "Chaudière-Appalaches"},
 "7_ch._oka,_saint-eustache_j7r_6a8":{"brand": "Esso", "lat": 45.552252, "lon": -73.894157, "name": "Couche-Tard #1286", "region": "Laurentides"},
