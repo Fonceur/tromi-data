@@ -1386,6 +1386,7 @@
 "3600_boul._guillaume-couture,_lévis_g6w_7l3":{"brand": "Ultramar", "lat": 46.769504, "lon": -71.200101, "name": "9420-2421 QUEBEC INC", "region": "Chaudière-Appalaches"},
 "3600_boul._sainte-adele,_sainte-adèle_j8b_2n7":{"brand": "Esso", "lat": 45.972805, "lon": -74.172767, "name": "9106-0186 Quebec Inc", "region": "Laurentides"},
 "3600_ch._sainte-béatrix,_saint-ambroise-de-kildare_j0k_1c0":{"brand": "Harnois", "lat": 46.088977, "lon": -73.515913, "name": "Harnois Énergies Inc.", "region": "Lanaudière"},
+"3601_boul._saint-jean,_dollard-des-ormeaux_h9g_1w9":{"brand": "Shell", "lat": 45.471255, "lon": -73.832364, "name": "9173-4996 QUÉBEC INC.", "region": "Montréal"},
 "360_boul._fiset,_sorel-tracy_j3p_3r2":{"brand": "Canadian Tire", "lat": 46.036347, "lon": -73.094537, "name": "La Société Canadian Tire Ltée", "region": "Montérégie"},
 "360_rte_cameron,_sainte-marie_g6e_3k9":{"brand": "Paquet", "lat": 46.464525, "lon": -71.044013, "name": "9144-4554 Québec Inc.", "region": "Chaudière-Appalaches"},
 "360_rue_cherrier,_montréal_h9c_1v2":{"brand": "Ultramar", "lat": 45.48887, "lon": -73.874328, "name": "2524-9970 QUEBEC INC", "region": "Montréal"},
