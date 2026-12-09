@@ -2272,6 +2272,7 @@
 "82-a_rue_principale,_saint-antonin_g0l_2j0":{"brand": "Petro-Canada", "lat": 47.783435, "lon": -69.4646, "name": "Dépanneur Voisin St-Antonin", "region": "Bas-Saint-Laurent"},
 "8200_boul._métropolitain_est,_montréal_h1k_1a1":{"brand": "Couche-Tard", "lat": 45.610018, "lon": -73.56113, "name": "Couche-Tard #332", "region": "Montréal"},
 "8201_rue_saint-jacques,_mirabel_j7n_1w7":{"brand": "Ultramar", "lat": 45.628393, "lon": -73.980922, "name": "9447-7411 Quebec Inc", "region": "Laurentides"},
+"822_boul._baril_ouest,_princeville_g6l_3w6":{"brand": "Petro-Canada", "lat": 46.150612, "lon": -71.886961, "name": "Dépanneur SPRINT Princeville", "region": "Centre-du-Québec"},
 "825_rue_des_quatres-saisons_est,_sherbrooke_j1e_3s1":{"brand": "Irving", "lat": 45.420336, "lon": -71.873338, "name": "Couche-Tard #741", "region": "Estrie"},
 "825_rue_jardins-fleuris_est,_sherbrooke_j1e_1j4":{"brand": "Shell", "lat": 45.419612, "lon": -71.872854, "name": "Dépanneur Sprint Sherbrooke", "region": "Estrie"},
 "825_rue_maisonneuve,_granby_j2j_1s5":{"brand": "Esso", "lat": 45.401508, "lon": -72.76048, "name": "Couche-Tard #707", "region": "Estrie"},
