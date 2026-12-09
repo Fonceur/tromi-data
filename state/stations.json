@@ -1858,6 +1858,7 @@
 "5555_boul._taschereau,_brossard_j4z_1a2":{"brand": "Canadian Tire", "lat": 45.481956, "lon": -73.463902, "name": "La Société Canadian Tire Ltée", "region": "Montérégie"},
 "5556_rte_112,_ascot_corner_j0b_1a0":{"brand": "Esso", "lat": 45.445821, "lon": -71.769657, "name": "9127-5719 Québec Inc", "region": "Estrie"},
 "555_boul._albiny-paquette,_mont-laurier_j9l_1l2":{"brand": "Shell", "lat": 46.550705, "lon": -75.49565, "name": "9368-8935 Québec inc.", "region": "Laurentides"},
+"555_côte_richelieu,_trois-rivières_g9a_5v4":{"brand": "Esso", "lat": 46.325064, "lon": -72.571621, "name": "Couche-Tard #858", "region": "Mauricie"},
 "555_rte_158,_saint-thomas_j0k_3l0":{"brand": "Harnois", "lat": 46.01269, "lon": -73.35661, "name": "Harnois Énergies Inc", "region": "Lanaudière"},
 "555_rue_denison_est,_granby_j2h_0n3":{"brand": "Ultramar", "lat": 45.393547, "lon": -72.682156, "name": "9562-0910 Québec Inc", "region": "Estrie"},
 "555_rue_saint-eustache,_saint-eustache_j7r_7e6":{"brand": "Bélisle", "lat": 45.566749, "lon": -73.924301, "name": "Comptoir d'essence Bélisle", "region": "Laurentides"},
