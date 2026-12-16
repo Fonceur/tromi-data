@@ -936,6 +936,7 @@
 "233_boul._albiny-paquette,_mont-laurier_j9l_1k2":{"brand": "Esso", "lat": 46.549032, "lon": -75.506011, "name": "Harnois Énergies Inc.", "region": "Laurentides"},
 "2340_boul._louis-xiv,_québec_g1c_1a7":{"brand": "Shell", "lat": 46.8914, "lon": -71.212683, "name": "9319-6756 QUÉBEC INC.", "region": "Capitale-Nationale"},
 "2342_rte_commerciale_sud,_témiscouata-sur-le-lac_g0l_1x0":{"brand": "Harnois", "lat": 47.614093, "lon": -68.804265, "name": "9317-2898 Québec Inc.", "region": "Bas-Saint-Laurent"},
+"234_rue_du_collège,_pont-rouge_g3h_0c6":{"brand": "Petro-Canada", "lat": 46.743504, "lon": -71.689051, "name": "Dépanneur SPRINT (234, rue du Collège)", "region": "Capitale-Nationale"},
 "2350_boul._saguenay,_rouyn-noranda_j9x_7g1":{"brand": "Petro-Canada", "lat": 48.271731, "lon": -79.027249, "name": "Dépanneur SPRINT Relais Noranda", "region": "Abitibi-Témiscamingue"},
 "2350_ch._gascon,_terrebonne_j6x_3a5":{"brand": "Shell", "lat": 45.724038, "lon": -73.666008, "name": "9408-1536 QUEBEC INC", "region": "Lanaudière"},
 "2350_des_patriotes_,_richelieu_j3l_6m7":{"brand": "Petro-Canada", "lat": 45.412578, "lon": -73.240273, "name": "9070-9783 QUÉBEC INC", "region": "Montérégie"},
