@@ -1161,6 +1161,7 @@
 "295_av._dorval,_dorval_h9s_3h5":{"brand": "Ultramar", "lat": 45.443671, "lon": -73.740189, "name": "9475-0270 Quebec Inc", "region": "Montréal"},
 "295_boul._simard,_saint-lambert_j4s_1r4":{"brand": "Esso", "lat": 45.4792, "lon": -73.4786, "name": "Couche-Tard #1292", "region": "Montérégie"},
 "2965_ch._sullivan,_val-d'or_j9p_0b8":{"brand": "Shell", "lat": 48.122768, "lon": -77.832251, "name": "9254-9658 Québec Inc.", "region": "Abitibi-Témiscamingue"},
+"296_boul._maloney_est,_gatineau_j8p_1c8":{"brand": "Esso", "lat": 45.484089, "lon": -75.644838, "name": "Dépanneur Amigos", "region": "Outaouais"},
 "298_ch._larocque,_salaberry-de-valleyfield_j6t_4b9":{"brand": "Couche-Tard", "lat": 45.246387, "lon": -74.13012, "name": "Couche-Tard #456", "region": "Montérégie"},
 "298_rue_bostonnais,_la_tuque_g9x_2g3":{"brand": "Harnois", "lat": 47.448247, "lon": -72.775228, "name": "Harnois Énergies Inc.", "region": "Mauricie"},
 "2991_rue_brodeur,_saint-alphonse-de-granby_j0e_2a0":{"brand": "Esso", "lat": 45.352045, "lon": -72.779569, "name": "Couche-Tard #1104", "region": "Estrie"},
