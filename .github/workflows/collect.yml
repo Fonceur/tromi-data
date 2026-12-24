@@ -10,8 +10,9 @@ on:
     - cron: "17 * * * *"
   workflow_dispatch:
 
+# Read-only by default. Only the collect job, which commits the history, can push.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: collect
@@ -21,6 +22,8 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: write
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
