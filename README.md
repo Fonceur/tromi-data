@@ -2,10 +2,10 @@
 
 Data collectors for [Tromi](https://play.google.com/store/apps/details?id=ca.romi.tromi), a free,
 ad-free app for Québec drivers. Four things are published here: the 30-day price history, which
-Tromi for Android reads from version 1.0.9; the same history one file per Québec day, which it
+Tromi for Android reads from version 1.0.10; the same history one file per Québec day, which it
 reads to fill a gap in a phone's history; daily regional averages, Tromi's own calculation, for
 its Gas Prices screen; and the whole archive, one file per month, for the full-screen price chart
-of Tromi for iOS, and of Tromi for Android from version 1.0.9.
+of Tromi for iOS, and of Tromi for Android from version 1.0.10.
 
 **Gas prices: Régie essence Québec, Régie de l'énergie.** Tromi is independent: it isn't mandated
 by, affiliated with or endorsed by the Régie de l'énergie. Reusing these prices comes with the
@@ -153,11 +153,13 @@ Live since 2026-11-07.
 - Before collection began (2026-10-31 02:30 UTC), rows come from `history/seed/`.
 - Under 2,000 stations, the build fails and Pages keeps the last good file.
 - About 2,450 stations and 186,000 rows on 2026-11-07: 3.4 MB, 620 KB gzipped.
+  On 2026-12-26, after 25 days of a collector run every hour: 2,478 stations and 208,000
+  rows, 3.9 MB, and 833 KB as Pages serves it gzipped (735 KB by that measure in November).
 
 ### `days/prices-YYYY-MM-DD.json`
 
 The 30-day file cut at Québec midnight, one file per day of its window: 31 files, the first and
-the last partial. Tromi, for Android from version 1.0.9 and for iPhone and iPad from version 1.0.4,
+the last partial. Tromi, for Android from version 1.0.10 and for iPhone and iPad from version 1.0.4,
 fills a gap of more than 12 hours in a phone's history from the days it covers, rather than the
 whole file. Live from the first deploy after 2026-11-15.
 
@@ -175,6 +177,7 @@ whole file. Live from the first deploy after 2026-11-15.
   file appears with the first deploy after Québec midnight.
 - About 34 KB gzipped for a full day, 44 KB at most, against 624 KB for the whole file
   (2026-11-15, gzip level 6).
+  On 2026-12-26, as Pages serves them: 30 to 48 KB for three full days sampled, against 833 KB.
 
 Every file carries `source` and `terms`, so a downloaded copy keeps its attribution. `schema` changes
 only for a format an older app can't read: the app rejects any other value and keeps the history
@@ -217,7 +220,7 @@ days, Québec time, before the last feed:
 ### `history/index.json` and `history/prices-YYYY-MM.json`
 
 The archive since its continuous start, one file per Québec month, which Tromi for iOS, and Tromi
-for Android from version 1.0.9, read to draw the full-screen price chart over any days since then.
+for Android from version 1.0.10, read to draw the full-screen price chart over any days since then.
 Live from the first deploy after 2026-11-13.
 
 ```json

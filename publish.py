@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build the two files the workflow deploys to GitHub Pages.
+"""Build the files the workflow deploys to GitHub Pages: the 30-day file, its day files,
+the regional averages and the monthly archive.
 
 `_site/data/qc/prices-30d.json`, the file Tromi backfills its price history from, holds the
 last 30 days of changes:
@@ -26,7 +27,12 @@ and the first moment from which the archive holds prices with no gap of more tha
 
     {"schema": 1, ..., "from": <epoch s>, "to": <epoch s>, "months": ["2026-09", ...]}
 
-Tromi for iOS reads them to draw a price chart over any days since `from` (W171).
+Tromi for iOS and for Android read them to draw a price chart over any days since `from`
+(W171).
+
+`_site/data/qc/days/prices-YYYY-MM-DD.json` is the 30-day file cut at Québec midnight, one
+file per day of its window, in its format (`build_days`). Both apps fill a gap in a phone's
+history from the days it covers.
 
 Sources: the collector's daily files, plus `history/seed/` for the time before
 collection began, when only test devices recorded prices.

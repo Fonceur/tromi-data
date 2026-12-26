@@ -29,8 +29,10 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      # The collector's tests only: a failing publish test must not stop collection,
+      # whose lost runs can't be re-fetched. The publish job runs its own.
       - name: Unit tests
-        run: python3 -m unittest discover -s tests
+        run: python3 -m unittest discover -s tests -p 'test_collect.py'
 
       - name: Collect
         run: python3 collect.py
@@ -52,13 +54,15 @@ jobs:
           git push -q
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
-  # Rebuilds the 30-day file Tromi backfills from and the daily regional averages,
-  # and deploys only those files to Pages (source: GitHub Actions), so the archive
-  # never lands on the site.
-  # Inert until the repo variable PUBLISH_PAGES is "true", which waits on the repo
-  # going public and Pages being enabled; a failed collect skips it, as does a feed
-  # with no change. A failed build (under either file's floor) writes neither file,
-  # so Pages keeps serving the last good copy of both.
+  # Rebuilds every published file (the 30-day file Tromi backfills from, its day
+  # files, the daily regional averages and the monthly archive) and deploys only
+  # those to Pages (source: GitHub Actions), so the collector's own files never
+  # land on the site.
+  # It runs while the repo variable PUBLISH_PAGES is "true" (since 2026-11-07, when
+  # the repo went public), so setting it to anything else stops publishing without
+  # stopping collection. A failed collect skips it, as does a feed with no change.
+  # A failed test or build (a file under its floor) writes no file, so Pages keeps
+  # serving the last good copy of each.
   publish:
     needs: collect
     if: ${{ vars.PUBLISH_PAGES == 'true' && (needs.collect.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') }}
@@ -70,6 +74,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -p 'test_publish.py'
 
       - name: Build
         run: python3 publish.py
