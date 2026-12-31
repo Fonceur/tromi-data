@@ -2089,6 +2089,7 @@
 "670_rue_principale,_lac-drolet_g0y_1c0":{"brand": "Harnois", "lat": 45.71854, "lon": -70.847666, "name": "Magasin Coop de Solidarité Lac-Drolet", "region": "Estrie"},
 "670_rue_principale,_roxton_pond_j0l_1z0":{"brand": "Ultramar", "lat": 45.466489, "lon": -72.668568, "name": "DEPANNEUR 670 INC", "region": "Estrie"},
 "671_rue_ellice,_beauharnois_j6n_1x8":{"brand": "Sonic", "lat": 45.313723, "lon": -73.878201, "name": "Sonic Dépanneur Gendron Beauharnois", "region": "Montérégie"},
+"675_av._godefroy,_bécancour_g9h_1s4":{"brand": "Petro-Canada", "lat": 46.296714, "lon": -72.537803, "name": "Dépanneur Godefroy Inc.", "region": "Centre-du-Québec"},
 "675_boul._laflèche,_baie-comeau_g5c_1c4":{"brand": "Petro-Canada", "lat": 49.200918, "lon": -68.255969, "name": "Dépanneur Sprint Laflèche", "region": "Côte-Nord"},
 "675_rte_saint-paul_nord,_rivière-héva_j0y_2n0":{"brand": "Shell", "lat": 48.238942, "lon": -78.221527, "name": "Station-Service Héva", "region": "Abitibi-Témiscamingue"},
 "676_boul._saint-jean-baptiste,_mercier_j6r_2a3":{"brand": "Couche-Tard", "lat": 45.31965, "lon": -73.739211, "name": "Couche-Tard #1089", "region": "Montérégie"},
